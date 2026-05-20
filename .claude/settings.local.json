@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /mnt/c/Users/colab/OneDrive/문서/test01 status)"
+    ]
+  }
+}
