@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git -C /mnt/c/Users/colab/OneDrive/문서/test01 status)"
+      "Bash(git -C /mnt/c/Users/colab/OneDrive/문서/test01 status)",
+      "mcp__tavily__tavily_search"
     ]
   }
 }
